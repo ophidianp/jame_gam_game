@@ -13,7 +13,16 @@ var click_amount := 0.0
 var level := 1
 var clicks_until_reset := 0
 var total_clicks_needed := 0
-
+var colours := [
+	Color.RED,
+	Color.ORANGE,
+	Color.YELLOW,
+	Color.GREEN,
+	Color.CYAN,
+	Color.BLUE,
+	Color.PURPLE,
+	Color.HOT_PINK,
+]
 
 
 # Called when the node enters the scene tree for the first time.
