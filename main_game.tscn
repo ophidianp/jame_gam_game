@@ -46,11 +46,14 @@ theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxEmpty_48e45")
 text = "PRESS THE BUTTON!!!"
 
-[node name="Button" type="Button" parent="ColorRect" unique_id=747272384]
+[node name="Button" type="Button" parent="." unique_id=747272384]
+texture_filter = 3
 layout_mode = 0
-offset_left = 549.0
-offset_top = 294.0
-offset_right = 605.0
-offset_bottom = 366.0
+offset_left = 691.0
+offset_top = 336.0
+offset_right = 747.0
+offset_bottom = 408.0
 theme_override_styles/normal = SubResource("StyleBoxEmpty_yx7mw")
 icon = ExtResource("1_1oj5k")
+icon_alignment = 1
+expand_icon = true
