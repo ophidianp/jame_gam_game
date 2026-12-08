@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cnuvfc2vsv8dm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_867yq"]
+bg_color = Color(1, 0, 0, 0.7921569)
+border_width_left = 7
+border_width_top = 7
+border_width_right = 7
+border_width_bottom = 7
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+corner_detail = 10
+
+[node name="MainMenu" type="Control" unique_id=1028005381]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1806808275]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 646.0
+color = Color(18.892157, 18.892157, 18.892157, 1)
+
+[node name="Main_Menu_Button_1" type="Button" parent="ColorRect" unique_id=1496673023]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 35.0
+offset_right = 301.0
+offset_bottom = 221.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
+
+[node name="Main_Menu_Button_2" type="Button" parent="ColorRect" unique_id=757573054]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 235.0
+offset_right = 301.0
+offset_bottom = 421.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
+
+[node name="Main_Menu_Button_3" type="Button" parent="ColorRect" unique_id=1683852764]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 435.0
+offset_right = 301.0
+offset_bottom = 621.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
