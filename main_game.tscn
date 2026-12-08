@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://ctycta8j8tw28"]
 
 [ext_resource type="Texture2D" uid="uid://mkswo1yv6yed" path="res://assets/button_textures/button_still.png" id="1_1oj5k"]
+[ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_6bm6p"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_dugkq"]
 [ext_resource type="Script" uid="uid://cogp22nc4eb3k" path="res://button.gd" id="2_yx7mw"]
-
-[sub_resource type="SystemFont" id="SystemFont_prtsi"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_48e45"]
 
@@ -29,12 +29,14 @@ offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=249054088]
+[node name="ColorRect" type="TextureRect" parent="." unique_id=1234128769]
+texture_filter = 3
 layout_mode = 0
-offset_left = -16.0
-offset_top = -46.0
-offset_right = 2151.0
-offset_bottom = 1270.0
+offset_left = 189.0
+offset_top = 60.0
+offset_right = 2113.0
+offset_bottom = 1145.0
+texture = ExtResource("1_6bm6p")
 
 [node name="TextEdit" type="TextEdit" parent="ColorRect" unique_id=232865759]
 layout_mode = 1
@@ -43,15 +45,15 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -231.5
-offset_top = -86.0
-offset_right = 449.5
-offset_bottom = 3.0
+offset_left = -612.0
+offset_top = -392.5
+offset_right = 771.0
+offset_bottom = -43.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_color = Color(0.55839247, 0.106471024, 0, 1)
-theme_override_fonts/font = SubResource("SystemFont_prtsi")
-theme_override_font_sizes/font_size = 64
+theme_override_colors/font_color = Color(0.83750606, 0.17967501, 0, 1)
+theme_override_fonts/font = ExtResource("2_dugkq")
+theme_override_font_sizes/font_size = 128
 theme_override_styles/normal = SubResource("StyleBoxEmpty_48e45")
 text = "PRESS THE BUTTON!!!"
 
