@@ -1,17 +1,29 @@
 [gd_scene format=3 uid="uid://cnuvfc2vsv8dm"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_867yq"]
-bg_color = Color(1, 0, 0, 0.7921569)
-border_width_left = 7
-border_width_top = 7
-border_width_right = 7
-border_width_bottom = 7
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 25
-corner_radius_top_right = 25
-corner_radius_bottom_right = 25
-corner_radius_bottom_left = 25
-corner_detail = 10
+[ext_resource type="Texture2D" uid="uid://bjh77opa8dspy" path="res://assets/Misc Textures/Main_Menu_Button_Pressed.png" id="1_gtid3"]
+[ext_resource type="Texture2D" uid="uid://drnvsp07k8f2d" path="res://assets/Misc Textures/red-pixel-pattern-or-background-vector.jpg" id="1_wugcc"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_gtid3"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dnfjo"]
+load_path = "res://.godot/imported/red-pixel-pattern-or-background-vector.jpg-f1136b11f100776eba3371295d55ccea.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_257up"]
+texture = SubResource("CompressedTexture2D_dnfjo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dnfjo"]
+texture = ExtResource("1_gtid3")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gtid3"]
+texture = ExtResource("1_wugcc")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gg0ol"]
+texture = ExtResource("1_wugcc")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f6ax7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h4b5h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kqbyw"]
 
 [node name="MainMenu" type="Control" unique_id=1028005381]
 layout_mode = 3
@@ -21,7 +33,7 @@ anchors_preset = 0
 layout_mode = 0
 offset_right = 1150.0
 offset_bottom = 646.0
-color = Color(18.892157, 18.892157, 18.892157, 1)
+color = Color(0, 0, 0, 1)
 
 [node name="Main_Menu_Button_1" type="Button" parent="ColorRect" unique_id=1496673023]
 layout_mode = 0
@@ -29,20 +41,40 @@ offset_left = 21.0
 offset_top = 35.0
 offset_right = 301.0
 offset_bottom = 221.0
-theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
+theme_override_styles/normal = SubResource("StyleBoxTexture_257up")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dnfjo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gtid3")
 
-[node name="Main_Menu_Button_2" type="Button" parent="ColorRect" unique_id=757573054]
+[node name="Main_Menu_Button_2" type="Button" parent="ColorRect" unique_id=524998443]
 layout_mode = 0
 offset_left = 21.0
 offset_top = 235.0
 offset_right = 301.0
 offset_bottom = 421.0
-theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
+theme_override_styles/normal = SubResource("StyleBoxTexture_gg0ol")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dnfjo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gtid3")
 
-[node name="Main_Menu_Button_3" type="Button" parent="ColorRect" unique_id=1683852764]
+[node name="Main_Menu_Button_3" type="Button" parent="ColorRect" unique_id=345270518]
 layout_mode = 0
 offset_left = 21.0
 offset_top = 435.0
 offset_right = 301.0
 offset_bottom = 621.0
-theme_override_styles/normal = SubResource("StyleBoxFlat_867yq")
+theme_override_styles/normal = SubResource("StyleBoxTexture_gg0ol")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dnfjo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gtid3")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=1391933344]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 16.0
+offset_right = 835.0
+offset_bottom = 77.0
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("2_gtid3")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxEmpty_f6ax7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h4b5h")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_kqbyw")
+text = "JAME GAM GAME"
