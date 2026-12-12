@@ -74,10 +74,10 @@ label2 = NodePath("../Label2")
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=916863231]
 layout_mode = 0
-offset_left = 244.0
-offset_top = 94.0
-offset_right = 2051.0
-offset_bottom = 176.0
+offset_left = 249.0
+offset_top = 158.0
+offset_right = 2056.0
+offset_bottom = 240.0
 theme_override_styles/background = SubResource("StyleBoxFlat_dugkq")
 theme_override_styles/fill = SubResource("StyleBoxFlat_2pltu")
 value = 50.0
@@ -86,10 +86,10 @@ show_percentage = false
 
 [node name="Label2" type="Label" parent="." unique_id=1675550708]
 layout_mode = 0
-offset_left = 1092.0
-offset_top = 183.0
-offset_right = 1905.0
-offset_bottom = 211.0
+offset_left = 1097.0
+offset_top = 247.0
+offset_right = 1910.0
+offset_bottom = 275.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
 theme_override_font_sizes/font_size = 24
@@ -97,10 +97,10 @@ text = "level"
 
 [node name="Label" type="Label" parent="." unique_id=1677612225]
 layout_mode = 0
-offset_left = 1090.0
-offset_top = 124.0
-offset_right = 1903.0
-offset_bottom = 152.0
+offset_left = 1095.0
+offset_top = 188.0
+offset_right = 1908.0
+offset_bottom = 216.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
 theme_override_font_sizes/font_size = 24
