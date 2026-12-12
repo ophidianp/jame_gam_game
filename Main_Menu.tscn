@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cnuvfc2vsv8dm"]
 
 [ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_wugcc"]
-[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_gtid3"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_gtid3"]
+[ext_resource type="Script" uid="uid://cpyslmtvp2sb" path="res://button_3.gd" id="3_gtid3"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f6ax7"]
 
@@ -49,6 +50,7 @@ size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("2_gtid3")
 theme_override_font_sizes/font_size = 24
 text = "Play Game"
+script = ExtResource("3_gtid3")
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=2086265669]
 texture_filter = 3
@@ -63,3 +65,5 @@ layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("2_gtid3")
 theme_override_font_sizes/font_size = 24
+
+[connection signal="pressed" from="VBoxContainer/Button3" to="VBoxContainer/Button3" method="_on_pressed"]
