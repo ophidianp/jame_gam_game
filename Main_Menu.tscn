@@ -43,14 +43,23 @@ offset_bottom = 667.24927
 scale = Vector2(2.5017715, 1.8478162)
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=1764404527]
+texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_gtid3")
+theme_override_font_sizes/font_size = 24
 text = "Play Game"
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=2086265669]
+texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_gtid3")
+theme_override_font_sizes/font_size = 24
 
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=224741405]
+texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_gtid3")
+theme_override_font_sizes/font_size = 24
