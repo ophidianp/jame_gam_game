@@ -15,4 +15,4 @@ func _process(delta: float) -> void:
 
 
 func _on_resume_pause_pressed() -> void:
-	get_tree().paused = false
+	visible = not visible
