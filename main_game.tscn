@@ -17,6 +17,22 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pltu"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dugkq"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 256
+corner_radius_top_right = 256
+corner_radius_bottom_right = 256
+corner_radius_bottom_left = 256
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2pltu"]
+bg_color = Color(0.8392157, 0.18039216, 0, 1)
+border_width_right = 16
+border_color = Color(1, 0.83522356, 0.79656816, 1)
+corner_radius_top_left = 256
+corner_radius_top_right = 256
+corner_radius_bottom_right = 256
+corner_radius_bottom_left = 256
+
 [node name="Control" type="Control" unique_id=777779242]
 layout_mode = 3
 anchors_preset = 15
@@ -34,8 +50,8 @@ texture_filter = 3
 layout_mode = 0
 offset_left = 189.0
 offset_top = 60.0
-offset_right = 2131.0
-offset_bottom = 1178.0
+offset_right = 2112.0
+offset_bottom = 1144.0
 texture = ExtResource("1_6bm6p")
 
 [node name="TextEdit" type="TextEdit" parent="ColorRect" unique_id=232865759]
@@ -46,25 +62,25 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -662.0
-offset_top = -343.0
-offset_right = 661.0
-offset_bottom = -131.0
+offset_left = -319.5
+offset_top = -494.0
+offset_right = 321.5
+offset_bottom = -420.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_color = Color(0.83750606, 0.17967501, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
-theme_override_font_sizes/font_size = 128
+theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxEmpty_48e45")
 text = "PRESS THE BUTTON!!!"
 
-[node name="Button" type="Button" parent="." unique_id=747272384]
+[node name="Button" type="Button" parent="." unique_id=747272384 node_paths=PackedStringArray("progress_bar", "label", "label2")]
 texture_filter = 3
 layout_mode = 0
-offset_left = 1134.0
-offset_top = 729.0
-offset_right = 1182.0
-offset_bottom = 793.0
+offset_left = 1125.0
+offset_top = 726.0
+offset_right = 1173.0
+offset_bottom = 790.0
 theme_override_styles/normal = SubResource("StyleBoxEmpty_yx7mw")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_ykeeq")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_6bm6p")
@@ -74,5 +90,42 @@ icon = ExtResource("1_1oj5k")
 icon_alignment = 1
 expand_icon = true
 script = ExtResource("2_yx7mw")
+progress_bar = NodePath("../ProgressBar")
+label = NodePath("../Label")
+label2 = NodePath("../Label2")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=916863231]
+layout_mode = 0
+offset_left = 265.0
+offset_top = 187.0
+offset_right = 2072.0
+offset_bottom = 269.0
+theme_override_styles/background = SubResource("StyleBoxFlat_dugkq")
+theme_override_styles/fill = SubResource("StyleBoxFlat_2pltu")
+value = 50.0
+rounded = true
+show_percentage = false
+
+[node name="Label2" type="Label" parent="." unique_id=1675550708]
+layout_mode = 0
+offset_left = 1113.0
+offset_top = 276.0
+offset_right = 1926.0
+offset_bottom = 304.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_dugkq")
+theme_override_font_sizes/font_size = 24
+text = "level"
+
+[node name="Label" type="Label" parent="." unique_id=1677612225]
+layout_mode = 0
+offset_left = 1111.0
+offset_top = 217.0
+offset_right = 1924.0
+offset_bottom = 245.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_dugkq")
+theme_override_font_sizes/font_size = 24
+text = "0/0"
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
