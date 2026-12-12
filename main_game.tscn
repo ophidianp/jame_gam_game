@@ -5,8 +5,6 @@
 [ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_dugkq"]
 [ext_resource type="Script" uid="uid://cogp22nc4eb3k" path="res://button.gd" id="2_yx7mw"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_48e45"]
-
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yx7mw"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ykeeq"]
@@ -54,26 +52,6 @@ offset_right = 2112.0
 offset_bottom = 1144.0
 texture = ExtResource("1_6bm6p")
 
-[node name="TextEdit" type="TextEdit" parent="ColorRect" unique_id=232865759]
-texture_filter = 3
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -319.5
-offset_top = -494.0
-offset_right = 321.5
-offset_bottom = -420.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(1, 1, 0, 1)
-theme_override_fonts/font = ExtResource("2_dugkq")
-theme_override_font_sizes/font_size = 64
-theme_override_styles/normal = SubResource("StyleBoxEmpty_48e45")
-text = "PRESS THE BUTTON!!!"
-
 [node name="Button" type="Button" parent="." unique_id=747272384 node_paths=PackedStringArray("progress_bar", "label", "label2")]
 texture_filter = 3
 layout_mode = 0
@@ -96,10 +74,10 @@ label2 = NodePath("../Label2")
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=916863231]
 layout_mode = 0
-offset_left = 265.0
-offset_top = 187.0
-offset_right = 2072.0
-offset_bottom = 269.0
+offset_left = 244.0
+offset_top = 94.0
+offset_right = 2051.0
+offset_bottom = 176.0
 theme_override_styles/background = SubResource("StyleBoxFlat_dugkq")
 theme_override_styles/fill = SubResource("StyleBoxFlat_2pltu")
 value = 50.0
@@ -108,10 +86,10 @@ show_percentage = false
 
 [node name="Label2" type="Label" parent="." unique_id=1675550708]
 layout_mode = 0
-offset_left = 1113.0
-offset_top = 276.0
-offset_right = 1926.0
-offset_bottom = 304.0
+offset_left = 1092.0
+offset_top = 183.0
+offset_right = 1905.0
+offset_bottom = 211.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
 theme_override_font_sizes/font_size = 24
@@ -119,10 +97,10 @@ text = "level"
 
 [node name="Label" type="Label" parent="." unique_id=1677612225]
 layout_mode = 0
-offset_left = 1111.0
-offset_top = 217.0
-offset_right = 1924.0
-offset_bottom = 245.0
+offset_left = 1090.0
+offset_top = 124.0
+offset_right = 1903.0
+offset_bottom = 152.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
 theme_override_font_sizes/font_size = 24

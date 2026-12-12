@@ -16,8 +16,8 @@ anchors_preset = 0
 
 [node name="ColorRect" type="TextureRect" parent="." unique_id=1332815947]
 layout_mode = 0
-offset_right = 1913.0
-offset_bottom = 1082.0
+offset_right = 1921.0
+offset_bottom = 1081.0
 texture = ExtResource("1_wugcc")
 
 [node name="TextEdit" type="TextEdit" parent="." unique_id=1391933344]

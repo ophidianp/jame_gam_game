@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://dld5drrslbm8l"
-path="res://.godot/imported/chonkysmol.ttf-05b2d1b8b0005ba9806ada92700da05f.fontdata"
+path="res://.godot/imported/chonkysmol.ttf-2196c264da68c4a88c5b52f8f473e755.fontdata"
 
 [deps]
 
-source_file="res://assets/Fonts/chonkysmol.ttf"
-dest_files=["res://.godot/imported/chonkysmol.ttf-05b2d1b8b0005ba9806ada92700da05f.fontdata"]
+source_file="res://assets/fonts/chonkysmol.ttf"
+dest_files=["res://.godot/imported/chonkysmol.ttf-2196c264da68c4a88c5b52f8f473e755.fontdata"]
 
 [params]
 
