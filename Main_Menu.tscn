@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://cnuvfc2vsv8dm"]
 
 [ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_wugcc"]
-[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_gtid3"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_gtid3"]
 [ext_resource type="Script" uid="uid://cpyslmtvp2sb" path="res://button_3.gd" id="3_gtid3"]
+[ext_resource type="Script" uid="uid://crtckpmbg64m8" path="res://button_2.gd" id="4_dnfjo"]
+[ext_resource type="Script" uid="uid://bb4usrb8mofkj" path="res://settings.gd" id="5_257up"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f6ax7"]
 
@@ -47,6 +49,7 @@ scale = Vector2(2.5017715, 1.8478162)
 texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
 theme_override_fonts/font = ExtResource("2_gtid3")
 theme_override_font_sizes/font_size = 24
 text = "Play Game"
@@ -56,14 +59,18 @@ script = ExtResource("3_gtid3")
 texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
 theme_override_fonts/font = ExtResource("2_gtid3")
 theme_override_font_sizes/font_size = 24
-script = ExtResource("3_gtid3")
+text = "HELP"
+script = ExtResource("4_dnfjo")
 
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=224741405]
 texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
 theme_override_fonts/font = ExtResource("2_gtid3")
 theme_override_font_sizes/font_size = 24
-script = ExtResource("3_gtid3")
+text = "SETTINGS"
+script = ExtResource("5_257up")

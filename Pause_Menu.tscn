@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b2lgc7syan0u"]
 
 [ext_resource type="Script" uid="uid://xvt17o1crhn3" path="res://pause_menu.gd" id="1_1rpp1"]
-[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_1rpp1"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_1rpp1"]
 [ext_resource type="Script" uid="uid://bv7ejt7o0gfo2" path="res://resume_pause.gd" id="4_pbcds"]
 [ext_resource type="Script" uid="uid://biunpyqpv3xw2" path="res://main_menu_pause.gd" id="5_606fb"]
 
@@ -23,6 +23,7 @@ offset_right = 1373.0
 offset_bottom = 478.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
 theme_override_fonts/font = ExtResource("2_1rpp1")
 theme_override_font_sizes/font_size = 48
 text = "RESUME"
@@ -41,6 +42,7 @@ offset_right = 1376.0
 offset_bottom = 824.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
 theme_override_fonts/font = ExtResource("2_1rpp1")
 theme_override_font_sizes/font_size = 48
 text = "maIN menu"

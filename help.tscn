@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://huwed30spnyu"]
+
+[ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_4abyq"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_l2nui"]
+[ext_resource type="Script" uid="uid://2w18jond21f5" path="res://back_button.gd" id="3_l2nui"]
+
+[node name="Help" type="Control" unique_id=1401397871]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="ColorRect" type="TextureRect" parent="." unique_id=1142169712]
+layout_mode = 0
+offset_right = 1921.0
+offset_bottom = 1081.0
+texture = ExtResource("1_4abyq")
+
+[node name="Label" type="Label" parent="." unique_id=793768829]
+layout_mode = 0
+offset_left = 468.0
+offset_top = 317.0
+offset_right = 1604.0
+offset_bottom = 755.0
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("2_l2nui")
+theme_override_font_sizes/font_size = 128
+text = "PRESS BUTTTON
+
+ITS NOT THAT HARD"
+
+[node name="Button" type="Button" parent="." unique_id=486012212]
+layout_mode = 0
+offset_left = 1604.0
+offset_top = 948.0
+offset_right = 1904.0
+offset_bottom = 1053.0
+theme_override_colors/font_color = Color(1, 0.20784314, 0.20784314, 1)
+theme_override_fonts/font = ExtResource("2_l2nui")
+theme_override_font_sizes/font_size = 48
+text = "Back"
+script = ExtResource("3_l2nui")
