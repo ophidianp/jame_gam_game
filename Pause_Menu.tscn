@@ -1,47 +1,50 @@
 [gd_scene format=3 uid="uid://b2lgc7syan0u"]
 
 [ext_resource type="Script" uid="uid://xvt17o1crhn3" path="res://pause_menu.gd" id="1_1rpp1"]
-[ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_yrbao"]
-[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/Fonts/chonkysmol.ttf" id="2_1rpp1"]
+[ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_1rpp1"]
+[ext_resource type="Script" uid="uid://bv7ejt7o0gfo2" path="res://resume_pause.gd" id="4_pbcds"]
+[ext_resource type="Script" uid="uid://biunpyqpv3xw2" path="res://main_menu_pause.gd" id="5_606fb"]
 
-[node name="PauseMenu" type="CanvasLayer" unique_id=479735187]
+[node name="PauseMenu" type="Control" unique_id=1465723563]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_1rpp1")
 
-[node name="Background" type="Sprite2D" parent="." unique_id=2090357390]
-position = Vector2(964, 538)
-scale = Vector2(1.670139, 1.6543208)
-texture = ExtResource("1_yrbao")
-
 [node name="Resume_Pause" type="Button" parent="." unique_id=1086772449]
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -426.0
-offset_top = -304.5
-offset_right = 431.0
-offset_bottom = -41.0
+offset_left = 516.0
+offset_top = 215.0
+offset_right = 1373.0
+offset_bottom = 478.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_1rpp1")
 theme_override_font_sizes/font_size = 48
 text = "RESUME"
+script = ExtResource("4_pbcds")
 
 [node name="Main_Menu_Pause" type="Button" parent="." unique_id=1819215551]
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -429.0
-offset_top = 41.0
-offset_right = 434.0
-offset_bottom = 304.5
+offset_left = 513.0
+offset_top = 560.5
+offset_right = 1376.0
+offset_bottom = 824.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_1rpp1")
 theme_override_font_sizes/font_size = 48
 text = "maIN menu"
+script = ExtResource("5_606fb")
 
+[connection signal="pressed" from="Resume_Pause" to="." method="_on_resume_pause_pressed"]
 [connection signal="pressed" from="Main_Menu_Pause" to="." method="_on_main_menu_pause_pressed"]

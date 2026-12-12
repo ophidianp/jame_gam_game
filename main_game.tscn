@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bufchr88776r4" path="res://assets/backgrounds/background.png" id="1_6bm6p"]
 [ext_resource type="FontFile" uid="uid://dld5drrslbm8l" path="res://assets/fonts/chonkysmol.ttf" id="2_dugkq"]
 [ext_resource type="Script" uid="uid://cogp22nc4eb3k" path="res://button.gd" id="2_yx7mw"]
+[ext_resource type="PackedScene" uid="uid://b2lgc7syan0u" path="res://Pause_Menu.tscn" id="5_dugkq"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yx7mw"]
 
@@ -105,5 +106,14 @@ theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_fonts/font = ExtResource("2_dugkq")
 theme_override_font_sizes/font_size = 24
 text = "0/0"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=969301163]
+
+[node name="PauseMenu" parent="CanvasLayer" unique_id=1465723563 instance=ExtResource("5_dugkq")]
+visible = false
+offset_left = -4.0
+offset_top = 65.0
+offset_right = -4.0
+offset_bottom = 65.0
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
